@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HostelFindr | Student Hostel &amp; PG Discovery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <script src="functions.js" defer></script>
+</head>
+<body>
+    <header id="top-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Hostel<span>Findr</span></a>
+      <button id="menu-toggle" class="btn-outline" type="button" aria-label="Toggle Menu">Menu</button>
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="gallery.html">Hostels</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Islamabad Campus Housing Directory</span>
+          <h1>Student hostels inspected in person, not guessed from old ads.</h1>
+          <p class="lead-text">Compare verified monthly rent, fiber internet speeds, mess menus, and walking minutes to your university gate without paying broker commissions.</p>
+
+          <form id="hero-search-form" class="hero-search">
+            <label for="hero-search-input" class="visually-hidden">Search by sector or hostel name</label>
+            <input type="text" id="hero-search-input" placeholder="Try F-10, Gate 1, Girls, Executive...">
+            <button type="submit" class="btn-primary">Search Hostels</button>
+          </form>
+
+          <div class="hero-actions">
+            <a href="gallery.html" class="btn-outline">Browse All 6 Hostels</a>
+            <a href="#quick-compare" class="text-link">Jump to Monthly Rate Tiers &darr;</a>
+          </div>
+        </div>
+        <aside class="hero-showcase" aria-label="Featured property preview">
+          <img src="images/hostel-1.jpg" alt="Margalla View Boys Hostel exterior and balcony">
+          <div class="showcase-caption">
+            <span class="badge">Top Pick &bull; Boys</span>
+            <h3>Margalla View Boys Hostel</h3>
+            <p>0.5 km from Gate 1 &bull; PKR 18,000 / month</p>
+            <a href="hostel1.html" class="text-link">View Full Specifications &rarr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="container section-block">
+      <h2>Browse by Accommodation Type</h2>
+      <div class="category-grid">
+        <a href="gallery.html?category=Boys" class="category-card">
+          <span class="badge">Boys Hostels</span>
+          <h3>Shared &amp; Twin Lodges</h3>
+          <p>Close to Gate 1 &amp; G-9 Metro with generator backup and daily mess.</p>
+        </a>
+        <a href="gallery.html?category=Girls" class="category-card">
+          <span class="badge">Girls Residencies</span>
+          <h3>Secure Female Hostels</h3>
+          <p>24/7 female wardens, biometric entry, and attached washrooms.</p>
+        </a>
+        <a href="gallery.html?category=Executive" class="category-card">
+          <span class="badge">Executive PG</span>
+          <h3>Private Study Studios</h3>
+          <p>Single rooms with ergonomic desks and high-speed leased fiber.</p>
+        </a>
+      </div>
+    </section>
+
+
+
+
+    <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> HostelFindr Islamabad. Built for students.</p>
+      <div class="footer-controls">
+        <span>Time: <span id="live-clock"></span></span>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button">Dark Theme</button>
+        <a href="#top-header">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

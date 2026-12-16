@@ -1,0 +1,95 @@
+ :root {
+  --bg-color: #faf7f2;
+  --surface-color: #ffffff;
+  --text-color: #1c2421;
+  --muted-text: #54615c;
+  --primary-color: #1b4332;
+  --primary-hover: #133124;
+  --accent-color: #c85a32;
+  --border-color: #e4ded3;
+  --visited-link: #2d5a46;
+  --active-link: #a64422;
+  --error-color: #b91c1c;
+  --success-color: #15803d;
+}
+
+body.dark {
+  --bg-color: #000000;
+  --surface-color: #000000;
+  --text-color: #f3efe8;
+  --muted-text: #a5b0ab;
+  --primary-color: #52b788;
+  --primary-hover: #40916c;
+  --accent-color: #e07a5f;
+  --border-color: #2a3631;
+  --visited-link: #74c69d;
+  --active-link: #f28482;
+}
+
+ 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: "Times New Roman", serif;
+  line-height: 1.22;
+  margin-bottom: 0.75rem;
+}
+
+h1 {
+  font-size: 1.85rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+.lead-text::first-letter {
+  font-family: "Fraunces", serif;
+  font-size: 1.45em;
+  font-weight: 700;
+  color: var(--accent-color);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+
+ 
+a:link {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:visited {
+  color: var(--visited-link);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:active {
+  color: var(--active-link);
+}
