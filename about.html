@@ -1,11 +1,92 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | HostelFinder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
-    
+  <header id="top-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Hostel<span>Findr</span></a>
+      <button id="menu-toggle" class="btn-outline" type="button" aria-label="Toggle Menu">Menu</button>
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Hostels</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section-block">
+    <section>
+      <span class="eyebrow">Our Verification Standard</span>
+      <h1>Built by Students Who Were Tired of Outdated Hostel Ads</h1>
+      <p class="lead-text">Relocating to Islamabad for university often means relying on forwarded WhatsApp photos or property dealers who charge half a month's rent just to show a room.</p>
+      <p>Every hostel listed on HostelFindr goes through a physical inspection before publication. Jump to our <a href="#inspection-checklist">4-step verification checklist</a>.</p>
+    </section>
+
+    <section id="inspection-checklist" class="section-block">
+      <h2>4-Step Inspection Checklist</h2>
+      <ol class="step-list">
+        <li><strong>Room &amp; Washroom Audit:</strong> Checking natural ventilation, mattress condition, and water pressure.</li>
+        <li><strong>Internet &amp; Power Test:</strong> Running speed tests on upper floors and verifying generator/UPS backup.</li>
+        <li><strong>Written Fee Breakdown:</strong> Confirming rent, refundable security deposit, and notice-period terms.</li>
+        <li><strong>Resident Pulse Check:</strong> Interviewing current student boarders about mess hygiene and warden support.</li>
+      </ol>
+    </section>
+
+    <section class="section-block">
+      <h2>Weekly Sector Inspection Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Sector Zone</th>
+              <th>Inspection Day</th>
+              <th>Verified Listings</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>F-8 &amp; F-10 Sectors</td>
+              <td>Mondays</td>
+              <td>14 Hostels</td>
+            </tr>
+            <tr>
+              <td>G-9 &amp; F-11 Sectors</td>
+              <td>Wednesdays</td>
+              <td>18 Hostels</td>
+            </tr>
+            <tr>
+              <td>H-8 &amp; H-9 Campus Belt</td>
+              <td>Fridays</td>
+              <td>21 Hostels</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Learn about modern web standards at <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> HostelFindr Islamabad. Built for students.</p>
+      <div class="footer-controls">
+        <span>Time: <span id="live-clock"></span></span>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button">Dark Theme</button>
+        <a href="#top-header">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
