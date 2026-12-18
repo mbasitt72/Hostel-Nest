@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hostels Directory | HostelFindr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header id="top-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Hostel<span>Findr</span></a>
+      <button id="menu-toggle" class="btn-outline" type="button" aria-label="Toggle Menu">Menu</button>
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" class="active">Hostels</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section-block">
+    <section>
+      <span class="eyebrow">Verified Student Accommodations</span>
+      <h1>Browse All Hostels &amp; PG Listings</h1>
+      <p>Filter by category, sort by monthly rent, or open any property's full specifications page. Jump to <a href="#utility-guide">included utilities</a>.</p>
+
+      <div class="filter-bar">
+        <input type="text" id="search-input" placeholder="Search hostel, sector, or gate..." aria-label="Search hostels">
+
+        <div class="filter-buttons" role="group" aria-label="Category filters">
+          <button type="button" class="filter-btn active" data-category="All">All</button>
+          <button type="button" class="filter-btn" data-category="Boys">Boys</button>
+          <button type="button" class="filter-btn" data-category="Girls">Girls</button>
+          <button type="button" class="filter-btn" data-category="Executive">Executive</button>
+        </div>
+
+        <select id="sort-select" aria-label="Sort by rent">
+          <option value="default">Sort: Featured</option>
+          <option value="low-high">Rent: Low to High</option>
+          <option value="high-low">Rent: High to Low</option>
+        </select>
+      </div>
+
+      <p id="gallery-status" class="status-text">Loading verified hostels...</p>
+      <div id="hostel-grid" class="card-grid"></div>
+    </section>
+
+    <section id="utility-guide" class="section-block">
+      <h2>Standard vs. Executive Utility Breakdown</h2>
+      <ul>
+        <li>High-speed fiber Wi-Fi routers installed on every floor</li>
+        <li>24/7 CCTV surveillance and biometric or smart-card entry</li>
+        <li>RO filtered drinking water and weekly common-area sanitation</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Facility</th>
+              <th>Standard Hostels</th>
+              <th>Executive PG</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Electricity &amp; AC</td>
+              <td>UPS/Genset; AC metered</td>
+              <td>Solar + Genset included</td>
+            </tr>
+            <tr>
+              <td>Laundry Service</td>
+              <td>Self-service machines</td>
+              <td>Weekly wash &amp; press</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Photography sourced from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> HostelFindr Islamabad. Built for students.</p>
+      <div class="footer-controls">
+        <span>Time: <span id="live-clock"></span></span>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button">Dark Theme</button>
+        <a href="#top-header">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
