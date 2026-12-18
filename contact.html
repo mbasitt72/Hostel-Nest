@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Visit | HostelFindr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header id="top-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Hostel<span>Findr</span></a>
+      <button id="menu-toggle" class="btn-outline" type="button" aria-label="Toggle Menu">Menu</button>
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Hostels</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section-block">
+    <section>
+      <span class="eyebrow">Direct Warden Scheduling</span>
+      <h1>Schedule a Room Tour or Inquiry</h1>
+      <p>Select a hostel below to book a physical walkthrough or ask about vacant seats. See <a href="#desk-hours">helpdesk timings</a> below.</p>
+
+      <form id="contact-form" class="contact-card" novalidate>
+        <div class="form-group">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="fullName" placeholder="e.g. Bilal Ahmed">
+        </div>
+
+        <div class="form-group">
+          <label for="email">University Email</label>
+          <input type="email" id="email" name="email" placeholder="e.g. bilal@student.edu.pk">
+        </div>
+
+        <div class="form-group">
+          <label for="hostel-choice">Select Hostel</label>
+          <select id="hostel-choice" name="hostelChoice">
+            <option value="">-- Choose a Hostel --</option>
+            <option value="Margalla View Boys Hostel">Margalla View Boys Hostel (F-10/3)</option>
+            <option value="F-10 Crescent Girls Residency">F-10 Crescent Girls Residency (F-10/2)</option>
+            <option value="Scholars Executive PG">Scholars Executive PG (F-8/4)</option>
+            <option value="Pine Avenue Student Lodge">Pine Avenue Student Lodge (G-9/1)</option>
+            <option value="Rosewood Girls Hostel">Rosewood Girls Hostel (H-8/2)</option>
+            <option value="Capital Suites Co-Living">Capital Suites Co-Living (F-11/1)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Preferred Visit Date &amp; Notes</label>
+          <textarea id="message" name="message" rows="4" placeholder="Mention your move-in month, room sharing preference, or questions..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary">Confirm Visit Request</button>
+        <p id="form-feedback" class="feedback-msg" role="alert"></p>
+      </form>
+    </section>
+
+    <section id="desk-hours" class="section-block">
+      <h2>Student Housing Desk Hours</h2>
+      <ul>
+        <li>Student Helpline: +92 51 8440912</li>
+        <li>Campus Booth: Student Facilitation Center, Ground Floor</li>
+      </ul>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Days</th>
+              <th>Hours</th>
+              <th>Available Support</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday – Friday</td>
+              <td>9:00 AM – 5:00 PM</td>
+              <td>Accompanied Hostel Walkthroughs</td>
+            </tr>
+            <tr>
+              <td>Saturday</td>
+              <td>10:00 AM – 2:00 PM</td>
+              <td>Phone &amp; Email Seat Checks</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Validate markup standards at <a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> HostelFindr Islamabad. Built for students.</p>
+      <div class="footer-controls">
+        <span>Time: <span id="live-clock"></span></span>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button">Dark Theme</button>
+        <a href="#top-header">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
