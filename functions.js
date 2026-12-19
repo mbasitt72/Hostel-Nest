@@ -1,0 +1,123 @@
+// 1. Dark Mode with localStorage
+const themeToggle = document.getElementById("theme-toggle");
+const savedTheme = localStorage.getItem("hostelfindr-theme");
+
+if (savedTheme === "dark") {
+  document.body.classList.add("dark");
+  if (themeToggle) themeToggle.textContent = "Light Theme";
+}
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark");
+    const isDark = document.body.classList.contains("dark");
+    localStorage.setItem("hostelfindr-theme", isDark ? "dark" : "light");
+    themeToggle.textContent = isDark ? "Light Theme" : "Dark Theme";
+  });
+}
+
+// 2. Mobile Menu Toggle
+const menuToggle = document.getElementById("menu-toggle");
+const mainNav = document.getElementById("main-nav");
+
+if (menuToggle && mainNav) {
+  menuToggle.addEventListener("click", () => {
+    mainNav.classList.toggle("open");
+  });
+}
+
+// 3. BOM: Current Year & Live Clock
+const yearSpan = document.getElementById("current-year");
+const clockSpan = document.getElementById("live-clock");
+
+if (yearSpan) {
+  yearSpan.textContent = new Date().getFullYear();
+}
+
+const updateClock = () => {
+  if (clockSpan) {
+    clockSpan.textContent = new Date().toLocaleTimeString();
+  }
+};
+
+updateClock();
+setInterval(updateClock, 1000);
+
+// 4. Home Hero Search Redirect
+const heroSearchForm = document.getElementById("hero-search-form");
+const heroSearchInput = document.getElementById("hero-search-input");
+
+if (heroSearchForm && heroSearchInput) {
+  heroSearchForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const query = encodeURIComponent(heroSearchInput.value.trim());
+    window.location.href = query ? `gallery.html?search=${query}` : "gallery.html";
+  });
+}
+
+// 5. Fetch JSON Data & Render Cards
+const hostelGrid = document.getElementById("hostel-grid");
+const searchInput = document.getElementById("search-input");
+const sortSelect = document.getElementById("sort-select");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const galleryStatus = document.getElementById("gallery-status");
+const detailMain = document.getElementById("hostel-detail-main");
+
+let allHostels = [];
+let activeCategory = "All";
+
+const renderHostelCards = (items) => {
+  if (!hostelGrid) return;
+  hostelGrid.innerHTML = "";
+
+  if (galleryStatus) {
+    galleryStatus.textContent = `Showing ${items.length} verified hostel(s)`;
+  }
+
+  items.forEach((hostel) => {
+    const card = document.createElement("article");
+    card.className = "hostel-card";
+
+    const imgLink = document.createElement("a");
+    imgLink.href = hostel.page;
+
+    const img = document.createElement("img");
+    img.src = hostel.image;
+    img.alt = `${hostel.name} in ${hostel.sector}`;
+    imgLink.append(img);
+
+    const badge = document.createElement("span");
+    badge.className = "badge";
+    badge.textContent = hostel.category;
+
+    const title = document.createElement("h3");
+    const titleLink = document.createElement("a");
+    titleLink.href = hostel.page;
+    titleLink.textContent = hostel.name;
+    title.append(titleLink);
+
+    const location = document.createElement("p");
+    location.textContent = `${hostel.sector} • ${hostel.distance}`;
+
+    const price = document.createElement("p");
+    price.className = "price-tag";
+    price.textContent = `PKR ${hostel.price.toLocaleString()} / month`;
+
+    const actions = document.createElement("div");
+    actions.className = "card-actions";
+
+    const specsBtn = document.createElement("a");
+    specsBtn.href = hostel.page;
+    specsBtn.className = "btn-outline btn-sm";
+    specsBtn.textContent = "Specifications";
+
+    const bookBtn = document.createElement("a");
+    bookBtn.href = `contact.html?hostel=${encodeURIComponent(hostel.name)}`;
+    bookBtn.className = "btn-primary btn-sm";
+    bookBtn.textContent = "Book Visit";
+
+    actions.append(specsBtn, bookBtn);
+    card.append(imgLink, badge, title, location, price, actions);
+    hostelGrid.append(card);
+  });
+};
