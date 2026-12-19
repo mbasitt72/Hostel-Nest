@@ -1,0 +1,89 @@
+[
+  {
+    "id": 1,
+    "page": "hostel-1.html",
+    "name": "Margalla View Boys Hostel",
+    "category": "Boys",
+    "price": 18000,
+    "deposit": 15000,
+    "distance": "0.5 km from Gate 1",
+    "sector": "F-10/3, Islamabad",
+    "rooms": "Triple & Double Shared",
+    "wifi": "150 Mbps Fiber (2 Routers/Floor)",
+    "power": "Hybrid Solar + 25 kVA Generator",
+    "mess": "2 Meals Daily (Breakfast & Dinner)",
+    "curfew": "11:30 PM (Gate Biometric)",
+    "laundry": "Self-service washing machines",
+    "warden": "24/7 On-site Warden & CCTV",
+    "summary": "Walking distance from Gate 1 with rooftop study terrace, reliable generator backup, and home-cooked daily mess.",
+    "rules": [
+      "Original CNIC and university student card copy required at check-in.",
+      "Visitors are permitted only in the ground-floor lounge until 8:00 PM.",
+      "30-day advance notice is required for security deposit refund."
+    ],
+    "image": "images/hostel-1.jpg",
+    "gallery": [
+      "images/hostel-1.jpg",
+      "images/hostel-2.jpg",
+      "images/hostel-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "page": "hostel-2.html",
+    "name": "F-10 Crescent Girls Residency",
+    "category": "Girls",
+    "price": 22000,
+    "deposit": 20000,
+    "distance": "1.2 km from Main Campus",
+    "sector": "F-10/2, Islamabad",
+    "rooms": "Double Attached-Bath Rooms",
+    "wifi": "200 Mbps PTCL Flash Fiber",
+    "power": "24/7 UPS + Auto-Start Generator",
+    "mess": "3 Meals Daily + Evening Tea",
+    "curfew": "9:30 PM (Parent SMS Alert)",
+    "laundry": "Weekly pickup & ironing included",
+    "warden": "Female Resident Warden + Guard",
+    "summary": "Purpose-built female student residency featuring attached tiled washrooms, dedicated study hall, and van pick-and-drop.",
+    "rules": [
+      "Verified parent or guardian contact list must be registered upon admission.",
+      "Night-out permission requires prior parental confirmation to the warden.",
+      "Electric heaters and high-wattage irons are restricted inside bedrooms."
+    ],
+    "image": "images/hostel-2.jpg",
+    "gallery": [
+      "images/hostel-2.jpg",
+      "images/hostel-5.jpg",
+      "images/hostel-6.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "page": "hostel-3.html",
+    "name": "Scholars Executive PG",
+    "category": "Executive",
+    "price": 28000,
+    "deposit": 25000,
+    "distance": "0.8 km from North Gate",
+    "sector": "F-8/4, Islamabad",
+    "rooms": "Single & Deluxe Twin Suites",
+    "wifi": "300 Mbps Dual-Band Mesh",
+    "power": "Full Solar Backup (AC Supported)",
+    "mess": "Optional Ala-Carte Cafeteria",
+    "curfew": "24/7 Smart Card Access",
+    "laundry": "Twice-weekly laundry service",
+    "warden": "Front Desk Concierge & CCTV",
+    "summary": "Quiet, acoustically insulated single rooms tailored for final-year thesis students and postgraduate researchers.",
+    "rules": [
+      "Quiet hours are strictly observed across study floors after 10:00 PM.",
+      "Air-conditioning sub-meter is billed monthly at actual government tariff.",
+      "Minimum stay commitment is one full academic semester (4 months)."
+    ],
+    "image": "images/hostel-3.jpg",
+    "gallery": [
+      "images/hostel-3.jpg",
+      "images/hostel-6.jpg",
+      "images/hostel-1.jpg"
+    ]
+  }
+]
