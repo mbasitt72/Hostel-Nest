@@ -85,5 +85,92 @@
       "images/hostel-6.jpg",
       "images/hostel-1.jpg"
     ]
+  },
+  {
+    "id": 4,
+    "page": "hostel-4.html",
+    "name": "Pine Avenue Student Lodge",
+    "category": "Boys",
+    "price": 15500,
+    "deposit": 12000,
+    "distance": "1.8 km from Campus",
+    "sector": "G-9/1, Islamabad",
+    "rooms": "Three-Bed Budget Rooms",
+    "wifi": "100 Mbps Fiber Connection",
+    "power": "UPS Lighting & Fan Backup",
+    "mess": "2 Meals Daily (Mon–Sun)",
+    "curfew": "11:00 PM Gate Closing",
+    "laundry": "Roof drying area + wash tubs",
+    "warden": "Live-in Manager",
+    "summary": "Budget-friendly student lodge near Metro Bus station with clean ventilated rooms, filtered water, and outdoor courtyard.",
+    "rules": [
+      "Monthly rent is payable by the 5th of every calendar month.",
+      "Motorbikes must be parked inside the locked inner courtyard.",
+      "Keep common kitchen and dining tables clean after meals."
+    ],
+    "image": "images/hostel-4.jpg",
+    "gallery": [
+      "images/hostel-4.jpg",
+      "images/hostel-1.jpg",
+      "images/hostel-3.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "page": "hostel-5.html",
+    "name": "Rosewood Girls Hostel",
+    "category": "Girls",
+    "price": 20500,
+    "deposit": 18000,
+    "distance": "0.6 km from Gate 2",
+    "sector": "H-8/2, Islamabad",
+    "rooms": "Double & Triple Rooms",
+    "wifi": "150 Mbps Nayatel Fiber",
+    "power": "24/7 Generator + Solar Geysers",
+    "mess": "2 Meals Daily + Sunday Brunch",
+    "curfew": "10:00 PM Biometric Check-in",
+    "laundry": "Automatic washing machines",
+    "warden": "24/7 Female Staff & Security",
+    "summary": "Six-minute walk to Gate 2 with landscaped lawn, solar hot water in winter, and biometric attendance logs.",
+    "rules": [
+      "Only registered female family members may visit inside guest hours.",
+      "Mess menu feedback is collected every Friday by the student committee.",
+      "Room changes are subject to availability at semester start."
+    ],
+    "image": "images/hostel-5.jpg",
+    "gallery": [
+      "images/hostel-5.jpg",
+      "images/hostel-2.jpg",
+      "images/hostel-6.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "page": "hostel-6.html",
+    "name": "Capital Suites Co-Living",
+    "category": "Executive",
+    "price": 32000,
+    "deposit": 30000,
+    "distance": "1.0 km from Main Campus",
+    "sector": "F-11/1, Islamabad",
+    "rooms": "Private Studio with Work Desk",
+    "wifi": "500 Mbps Dedicated Leased Line",
+    "power": "100% Uninterrupted Solar + Genset",
+    "mess": "Chef Kitchen + Self-Cook Pantry",
+    "curfew": "24/7 Face-ID Turnstile",
+    "laundry": "In-house washer & dryer lounge",
+    "warden": "Hospitality Desk & Housekeeping",
+    "summary": "All-inclusive private student studios featuring ergonomic study desks, weekly housekeeping, and co-working lounge.",
+    "rules": [
+      "All utilities, high-speed internet, and weekly room cleaning are included.",
+      "Smoking and open flames are strictly prohibited indoors.",
+      "Digital lease agreement is signed online prior to key handover."
+    ],
+    "image": "images/hostel-6.jpg",
+    "gallery": [
+      "images/hostel-6.jpg",
+      "images/hostel-3.jpg",
+      "images/hostel-5.jpg"
+    ]
   }
 ]
