@@ -177,7 +177,7 @@ a:active {
 
 .btn-primary {
   background-color: var(--primary-color);
-  color: #ffffff;
+  color: #ffffff !important;
 }
 
 .btn-primary:hover {

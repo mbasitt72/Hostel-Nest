@@ -294,7 +294,7 @@ const initDataPages = async () => {
   if (!hostelGrid && !detailMain) return;
 
   try {
-    const response = await fetch("data/items.json");
+    const response = await fetch("data.json");
     if (!response.ok) {
       throw new Error(`HTTP status ${response.status}`);
     }

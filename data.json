@@ -1,7 +1,7 @@
  [
   {
     "id": 1,
-    "page": "hostel-1.html",
+    "page": "hostel1.html",
     "name": "Margalla View Boys Hostel",
     "category": "Boys",
     "price": 18000,
@@ -21,16 +21,16 @@
       "Visitors are permitted only in the ground-floor lounge until 8:00 PM.",
       "30-day advance notice is required for security deposit refund."
     ],
-    "image": "images/image1.jfif",
+    "image": "image1.jfif",
     "gallery": [
-      "images/image1.jfif",
-      "images/image2.jfif",
-      "images/image3.jfif"
+      "image1.jfif",
+      "image2.jfif",
+      "image3.jfif"
     ]
   },
   {
     "id": 2,
-    "page": "hostel-2.html",
+    "page": "hostel2.html",
     "name": "F-10 Crescent Girls Residency",
     "category": "Girls",
     "price": 22000,
@@ -50,16 +50,16 @@
       "Night-out permission requires prior parental confirmation to the warden.",
       "Electric heaters and high-wattage irons are restricted inside bedrooms."
     ],
-    "image": "images/image2.jfif",
+    "image": " image6.jfif",
     "gallery": [
-      "images/image2.jfif",
-      "images/image5.jfif",
-      "images/image6.jfif"
+      " image.jfif",
+      " image5.jfif",
+      "image6.jfif"
     ]
   },
   {
     "id": 3,
-    "page": "hostel-3.html",
+    "page": "hostel3.html",
     "name": "Scholars Executive PG",
     "category": "Executive",
     "price": 28000,
@@ -79,16 +79,16 @@
       "Air-conditioning sub-meter is billed monthly at actual government tariff.",
       "Minimum stay commitment is one full academic semester (4 months)."
     ],
-    "image": "images/image3.jfif",
+    "image": "image3.jfif",
     "gallery": [
-      "images/image3.jfif",
-      "images/image6.jfif",
-      "images/image1.jfif"
+      "image3.jfif",
+      "image6.jfif",
+      "image1.jfif"
     ]
   },
   {
     "id": 4,
-    "page": "hostel-4.html",
+    "page": "hostel4.html",
     "name": "Pine Avenue Student Lodge",
     "category": "Boys",
     "price": 15500,
@@ -108,16 +108,16 @@
       "Motorbikes must be parked inside the locked inner courtyard.",
       "Keep common kitchen and dining tables clean after meals."
     ],
-    "image": "images/image4.jfif",
+    "image": "image4.jfif",
     "gallery": [
-      "images/image4.jfif",
-      "images/image1.jfif",
-      "images/image3.jfif"
+      "image4.jfif",
+      "image1.jfif",
+      "image3.jfif"
     ]
   },
   {
     "id": 5,
-    "page": "hostel-5.html",
+    "page": "hostel5.html",
     "name": "Rosewood Girls Hostel",
     "category": "Girls",
     "price": 20500,
@@ -137,16 +137,16 @@
       "Mess menu feedback is collected every Friday by the student committee.",
       "Room changes are subject to availability at semester start."
     ],
-    "image": "images/image5.jfif",
+    "image": "image5.jfif",
     "gallery": [
-      "images/image5.jfif",
-      "images/image2.jfif",
-      "images/image6.jfif"
+      "image5.jfif",
+      "image2.jfif",
+      "image6.jfif"
     ]
   },
   {
     "id": 6,
-    "page": "hostel-6.html",
+    "page": "hostel6.html",
     "name": "Capital Suites Co-Living",
     "category": "Executive",
     "price": 32000,
@@ -166,11 +166,11 @@
       "Smoking and open flames are strictly prohibited indoors.",
       "Digital lease agreement is signed online prior to key handover."
     ],
-    "image": "images/image6.jfif",
+    "image": "image6.jfif",
     "gallery": [
-      "images/image6.jfif",
-      "images/image3.jfif",
-      "images/image5.jfif"
+      "image6.jfif",
+      "image3.jfif",
+      "image5.jfif"
     ]
   }
 ]
