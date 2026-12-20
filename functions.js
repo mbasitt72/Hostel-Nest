@@ -203,3 +203,135 @@ if (contactForm && feedbackMsg) {
     contactForm.reset();
   });
 }
+
+// 7. Render Individual Hostel Specification Pages & Init Fetch
+const renderHostelDetail = (hostel) => {
+  const detailHeader = document.getElementById("detail-header");
+  const mainImg = document.getElementById("detail-main-img");
+  const thumbsWrap = document.getElementById("detail-thumbs");
+  const specsBody = document.getElementById("detail-specs-body");
+  const rulesList = document.getElementById("detail-rules-list");
+
+  if (detailHeader) {
+    detailHeader.innerHTML = "";
+    const badge = document.createElement("span");
+    badge.className = "badge";
+    badge.textContent = `${hostel.category} Accommodation`;
+
+    const h1 = document.createElement("h1");
+    h1.textContent = hostel.name;
+
+    const summary = document.createElement("p");
+    summary.className = "lead-text";
+    summary.textContent = hostel.summary;
+
+    detailHeader.append(badge, h1, summary);
+  }
+
+  if (mainImg && thumbsWrap && Array.isArray(hostel.gallery)) {
+    mainImg.src = hostel.gallery[0];
+    mainImg.alt = `${hostel.name} photo 1`;
+    thumbsWrap.innerHTML = "";
+
+    hostel.gallery.forEach((imgPath, index) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = index === 0 ? "thumb-btn active" : "thumb-btn";
+
+      const thumbImg = document.createElement("img");
+      thumbImg.src = imgPath;
+      thumbImg.alt = `${hostel.name} view ${index + 1}`;
+      btn.append(thumbImg);
+
+      btn.addEventListener("click", () => {
+        mainImg.src = imgPath;
+        mainImg.alt = `${hostel.name} photo ${index + 1}`;
+        thumbsWrap.querySelectorAll(".thumb-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+      });
+
+      thumbsWrap.append(btn);
+    });
+  }
+
+  if (specsBody) {
+    specsBody.innerHTML = "";
+    const rows = [
+      ["Sector & Campus Distance", `${hostel.sector} (${hostel.distance})`],
+      ["Monthly Rent", `PKR ${hostel.price.toLocaleString()} / month`],
+      ["Refundable Security Deposit", `PKR ${hostel.deposit.toLocaleString()}`],
+      ["Room Occupancy", hostel.rooms],
+      ["Internet & Wi-Fi", hostel.wifi],
+      ["Power Backup", hostel.power],
+      ["Mess & Dining", hostel.mess],
+      ["Gate Curfew", hostel.curfew],
+      ["Laundry Facility", hostel.laundry],
+      ["Security & Warden", hostel.warden]
+    ];
+
+    rows.forEach(([label, value]) => {
+      const tr = document.createElement("tr");
+      const tdKey = document.createElement("td");
+      tdKey.textContent = label;
+      const tdVal = document.createElement("td");
+      tdVal.textContent = value;
+      tr.append(tdKey, tdVal);
+      specsBody.append(tr);
+    });
+  }
+
+  if (rulesList && Array.isArray(hostel.rules)) {
+    rulesList.innerHTML = "";
+    hostel.rules.forEach((ruleText) => {
+      const li = document.createElement("li");
+      li.textContent = ruleText;
+      rulesList.append(li);
+    });
+  }
+};
+
+const initDataPages = async () => {
+  if (!hostelGrid && !detailMain) return;
+
+  try {
+    const response = await fetch("data/items.json");
+    if (!response.ok) {
+      throw new Error(`HTTP status ${response.status}`);
+    }
+    allHostels = await response.json();
+
+    if (hostelGrid) {
+      const params = new URLSearchParams(window.location.search);
+      const urlCategory = params.get("category");
+      const urlSearch = params.get("search");
+
+      if (urlCategory) {
+        activeCategory = urlCategory;
+        filterButtons.forEach((btn) => {
+          btn.classList.toggle("active", btn.dataset.category === urlCategory);
+        });
+      }
+
+      if (urlSearch && searchInput) {
+        searchInput.value = urlSearch;
+      }
+
+      applyDirectoryFilters();
+    }
+
+    if (detailMain) {
+      const hostelId = Number(detailMain.dataset.hostelId);
+      const selectedHostel = allHostels.find((h) => h.id === hostelId);
+      if (selectedHostel) {
+        renderHostelDetail(selectedHostel);
+      }
+    }
+  } catch (error) {
+    if (galleryStatus) {
+      galleryStatus.textContent = "Could not load data/items.json. Please open with Live Server or GitHub Pages.";
+    }
+    console.error("Error loading hostel JSON:", error);
+  }
+};
+
+initDataPages();
