@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pine Avenue Student Lodge | HostelFindr</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header id="top-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">Hostel<span>Findr</span></a>
+      <button id="menu-toggle" class="btn-outline" type="button" aria-label="Toggle Menu">Menu</button>
+      <nav id="main-nav">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html" class="active">Hostels</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="hostel-detail-main" class="container section-block" data-hostel-id="4">
+    <p class="breadcrumb"><a href="gallery.html">&larr; Back to All Hostels</a></p>
+    <div id="detail-header" class="detail-header">
+      <h1>Pine Avenue Student Lodge</h1>
+      <p class="lead-text">Loading full property specifications...</p>
+    </div>
+
+    <section class="detail-gallery-section" aria-label="Hostel photo gallery">
+      <img id="detail-main-img" class="detail-hero-img" src="images/image4.jfif" alt="Pine Avenue Student Lodge main photo">
+      <div id="detail-thumbs" class="thumb-row"></div>
+    </section>
+
+    <section id="specs-table-section" class="section-block">
+      <h2>Facility &amp; Fee Specifications</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Specification</th>
+              <th>Verified Details</th>
+            </tr>
+          </thead>
+          <tbody id="detail-specs-body">
+            <tr>
+              <td>Location</td>
+              <td>G-9/1, Islamabad (1.8 km from Campus)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>House Rules &amp; Admission Terms</h2>
+      <ul id="detail-rules-list" class="feature-list">
+        <li>Monthly rent is payable by the 5th of every calendar month.</li>
+      </ul>
+      <div class="hero-actions">
+        <a id="detail-book-btn" href="contact.html?hostel=Pine%20Avenue%20Student%20Lodge" class="btn-primary">Book a Visit for This Hostel</a>
+        <a href="hostel-3.html" class="btn-outline">&larr; Previous</a>
+        <a href="hostel-5.html" class="btn-outline">Next Hostel &rarr;</a>
+      </div>
+      <p class="external-note">Explore neighborhood streets on <a href="https://www.openstreetmap.org" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> HostelFindr Islamabad. Built for students.</p>
+      <div class="footer-controls">
+        <span>Time: <span id="live-clock"></span></span>
+        <button id="theme-toggle" class="btn-outline btn-sm" type="button">Dark Theme</button>
+        <a href="#top-header">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
