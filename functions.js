@@ -121,3 +121,43 @@ const renderHostelCards = (items) => {
     hostelGrid.append(card);
   });
 };
+
+const applyDirectoryFilters = () => {
+  const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+  const sortMode = sortSelect ? sortSelect.value : "default";
+
+  let filtered = allHostels.filter((item) => {
+    const matchesCategory = activeCategory === "All" || item.category === activeCategory;
+    const matchesQuery =
+      item.name.toLowerCase().includes(query) ||
+      item.sector.toLowerCase().includes(query) ||
+      item.distance.toLowerCase().includes(query) ||
+      item.category.toLowerCase().includes(query);
+    return matchesCategory && matchesQuery;
+  });
+
+  if (sortMode === "low-high") {
+    filtered = [...filtered].sort((a, b) => a.price - b.price);
+  } else if (sortMode === "high-low") {
+    filtered = [...filtered].sort((a, b) => b.price - a.price);
+  }
+
+  renderHostelCards(filtered);
+};
+
+if (searchInput) {
+  searchInput.addEventListener("input", applyDirectoryFilters);
+}
+
+if (sortSelect) {
+  sortSelect.addEventListener("change", applyDirectoryFilters);
+}
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    filterButtons.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    activeCategory = btn.dataset.category;
+    applyDirectoryFilters();
+  });
+});
