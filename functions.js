@@ -161,3 +161,45 @@ filterButtons.forEach((btn) => {
     applyDirectoryFilters();
   });
 });
+
+// 6. Contact Form Validation & Pre-selection
+const contactForm = document.getElementById("contact-form");
+const hostelChoiceSelect = document.getElementById("hostel-choice");
+const feedbackMsg = document.getElementById("form-feedback");
+
+if (hostelChoiceSelect) {
+  const params = new URLSearchParams(window.location.search);
+  const preselectedHostel = params.get("hostel");
+  if (preselectedHostel) {
+    hostelChoiceSelect.value = preselectedHostel;
+  }
+}
+
+if (contactForm && feedbackMsg) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const nameVal = document.getElementById("full-name").value.trim();
+    const emailVal = document.getElementById("email").value.trim();
+    const hostelVal = hostelChoiceSelect.value;
+    const messageVal = document.getElementById("message").value.trim();
+
+    feedbackMsg.className = "feedback-msg";
+
+    if (nameVal === "" || emailVal === "" || hostelVal === "" || messageVal === "") {
+      feedbackMsg.classList.add("error");
+      feedbackMsg.textContent = "Please fill in all four fields before submitting your visit request.";
+      return;
+    }
+
+    if (!emailVal.includes("@") || !emailVal.includes(".")) {
+      feedbackMsg.classList.add("error");
+      feedbackMsg.textContent = "Please enter a valid university or personal email address.";
+      return;
+    }
+
+    feedbackMsg.classList.add("success");
+    feedbackMsg.textContent = `Request received, ${nameVal}! The warden at ${hostelVal} will reply to ${emailVal} shortly.`;
+    contactForm.reset();
+  });
+}
